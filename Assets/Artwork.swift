@@ -1,8 +1,59 @@
 import AppKit
 import SwiftUI
 
-// Documentation uses only synthetic content and the real floating card.
+// Translated illustration for the English guide. The app itself uses Chinese.
+private struct EnglishPreview: View {
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            HStack(spacing: 6) {
+                ThreadMark(size: 21)
+                Text("ThreadCue").font(.system(size: 14, weight: .semibold, design: .rounded))
+                Spacer()
+                Image(systemName: "arrow.triangle.branch")
+                Text("Following")
+                Image(systemName: "chevron.down")
+                Divider().frame(height: 14).padding(.horizontal, 5)
+                Image(systemName: "pin")
+                Image(systemName: "chevron.up").padding(.horizontal, 8)
+                Image(systemName: "xmark")
+            }.font(.system(size: 12, weight: .medium))
+            HStack {
+                Text("Reader · Scroll position").font(.system(size: 17, weight: .semibold))
+                Spacer()
+                Text("●  In progress").font(.system(size: 11, weight: .medium))
+                    .foregroundStyle(Color(red: 0.02, green: 0.46, blue: 0.36))
+                    .padding(.horizontal, 9).padding(.vertical, 4)
+                    .background(.mint.opacity(0.13), in: Capsule())
+            }
+            let card = Card(state: Snapshot())
+            card.block("Goal", "Remember where readers left off in each chapter.")
+            card.block("Latest request", "Stop the page from jumping to the top on refresh.")
+            Text("3 updates since you left  ›").foregroundStyle(iris).font(.system(size: 12, weight: .medium))
+            VStack(alignment: .leading, spacing: 8) {
+                HStack {
+                    Image(systemName: "waveform.path.ecg")
+                    Text("Current activity")
+                    Spacer()
+                    Text("Just now").font(.system(size: 11)).foregroundStyle(.secondary)
+                }.foregroundStyle(iris).font(.system(size: 12, weight: .semibold))
+                Text("Refreshing now keeps your place. Testing whether switching chapters does too.")
+                    .font(.system(size: 13.5)).lineSpacing(3).fixedSize(horizontal: false, vertical: true)
+            }.padding(13).background(iris.opacity(0.065), in: RoundedRectangle(cornerRadius: 13))
+            HStack {
+                Image(systemName: "terminal")
+                Text("8 tool calls · 2 file changes")
+                Spacer()
+                Text("History  ›").foregroundStyle(iris)
+            }.font(.system(size: 11.5)).foregroundStyle(.secondary)
+        }.padding(18).frame(width: 362).fixedSize(horizontal: false, vertical: true)
+            .background(.white, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+    }
+}
+
+// Both covers use synthetic examples.
+
 private struct Cover: View {
+    var english = false
     let mint = Color(red: 0.45, green: 1, blue: 0.85)
     let lilac = Color(red: 0.78, green: 0.74, blue: 1)
     var sample: Snapshot {
@@ -50,10 +101,12 @@ private struct Cover: View {
                 Text("Pick up where\nyou left off.")
                     .font(.system(size: 45, weight: .medium)).tracking(-0.6)
                     .foregroundStyle(lilac).padding(.top, 28)
-                Text("随时切换，思路不断。").font(.system(size: 20, weight: .medium))
-                    .tracking(2).foregroundStyle(.white.opacity(0.87)).padding(.top, 15)
+                Text(english ? "A menu bar app for Codex on macOS" : "随时切换，思路不断。").font(.system(size: 20, weight: .medium))
+                    .tracking(english ? 0 : 2).foregroundStyle(.white.opacity(0.87)).padding(.top, 15)
             }.foregroundStyle(.white).frame(width: 470, alignment: .leading).position(x: 313, y: 211)
-            Card(state: sample).environment(\.colorScheme, .light)
+            Group {
+                if english { EnglishPreview() } else { Card(state: sample) }
+            }.environment(\.colorScheme, .light)
                 .shadow(color: .black.opacity(0.34), radius: 26, y: 15)
                 .scaleEffect(1.1).position(x: 785, y: 233)
         }
@@ -75,5 +128,6 @@ private struct Cover: View {
     @MainActor static func main() throws {
         try save(ThreadMark(size: 512), "Assets/logo.png", scale: 1)
         try save(Cover(), "Assets/cover.png", scale: 1.5)
+        try save(Cover(english: true), "Assets/cover_en.png", scale: 1.5)
     }
 }

@@ -7,15 +7,13 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 root = Path(__file__).resolve().parent
 manifest = (
-    '.gitignore', 'Icon.swift', 'Info.plist', 'README.md', 'PRIVACY.md', 'SECURITY.md',
-    'Assets/Artwork.swift', 'Assets/render.sh', 'Assets/cover.png', 'Assets/logo.png',
+    '.gitignore', 'Icon.swift', 'Info.plist', 'README.md', 'README_zh.md', 'LICENSE', 'PRIVACY.md', 'SECURITY.md',
+    'Assets/Artwork.swift', 'Assets/render.sh', 'Assets/cover.png', 'Assets/cover_en.png', 'Assets/logo.png',
     'Sources/Brand.swift', 'Sources/Brief.swift', 'Sources/Card.swift', 'Sources/ChildOutput.swift',
     'Sources/Desktop.swift', 'Sources/Remote.swift', 'Sources/Session.swift', 'Sources/main.swift',
     'Tests/BriefTests.swift', 'Tests/Layout.swift', 'Tests/RemoteTests.py', 'Tests/SessionTests.swift',
     'brief.schema.json', 'build.sh', 'remote.py', 'test.sh', 'package.py',
 )
-if (root / 'LICENSE').is_file():
-    manifest += ('LICENSE',)
 version = plistlib.loads((root / 'Info.plist').read_bytes())['CFBundleShortVersionString']
 if not re.fullmatch(r'[0-9]+(?:\.[0-9]+){2}', version):
     raise ValueError("Invalid version")
