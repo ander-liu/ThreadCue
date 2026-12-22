@@ -1,7 +1,6 @@
 <div align="center">
   <p><strong>English</strong> · <a href="README_zh.md">简体中文</a></p>
   <img src="Assets/cover_en.png" width="100%" alt="ThreadCue — Pick up where you left off. A sample Codex thread shows a fix in progress and three updates since the reader last checked in.">
-  <p><strong>macOS 14+</strong> &nbsp; · &nbsp; <a href="LICENSE">MIT</a></p>
   <p><a href="#quick-start">Quick start</a> &nbsp; · &nbsp; <a href="#using-threadcue">Using ThreadCue</a> &nbsp; · &nbsp; <a href="#privacy">Privacy</a> &nbsp; · &nbsp; <a href="#development">Development</a></p>
 </div>
 
