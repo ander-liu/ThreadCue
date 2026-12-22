@@ -11,9 +11,6 @@
 
 Leave a test suite running in one thread while you work on the UI in another. When you switch back, click the update count to catch up on just the steps you missed. The card then collapses into a small status bar.
 
-> [!NOTE]
-> The preview above is an English illustration with sample data. The app currently uses Simplified Chinese for its interface and generated summaries. The [Chinese guide](README_zh.md) includes the exact menu labels.
-
 ## Quick start
 
 Find versioned builds on the [Releases page](https://github.com/ander-liu/ThreadCue/releases). To build from source, follow the steps below.
