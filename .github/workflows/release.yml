@@ -1,0 +1,33 @@
+name: Publish ThreadCue
+
+on:
+  push:
+    tags: ['v0.3.0']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check tag and build for Apple silicon
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = "v$(plutil -extract CFBundleShortVersionString raw Info.plist)"
+          test "$(uname -m)" = arm64
+          ./test.sh
+          ./build.sh
+          python3 package.py
+          ./release.sh
+      - name: Publish verified archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "ThreadCue $GITHUB_REF_NAME" --notes-file RELEASE.md \
+            .build/release/ThreadCue-*.zip .build/release/SHA256SUMS

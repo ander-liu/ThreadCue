@@ -8,6 +8,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 root = Path(__file__).resolve().parent
 manifest = (
     '.gitignore', 'Icon.swift', 'Info.plist', 'README.md', 'README_zh.md', 'LICENSE', 'PRIVACY.md', 'SECURITY.md',
+    'RELEASE.md', 'release.sh',
     'Assets/Artwork.swift', 'Assets/render.sh', 'Assets/cover.png', 'Assets/cover_en.png', 'Assets/logo.png',
     'Sources/Brand.swift', 'Sources/Brief.swift', 'Sources/Card.swift', 'Sources/ChildOutput.swift',
     'Sources/Desktop.swift', 'Sources/Remote.swift', 'Sources/Session.swift', 'Sources/main.swift',
