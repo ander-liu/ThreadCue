@@ -1,8 +1,8 @@
 <div align="center">
   <p><a href="README.md">English</a> · <strong>简体中文</strong></p>
   <img src="Assets/cover.png" width="100%" alt="ThreadCue — Pick up where you left off. 随时切换，思路不断。右侧是用虚构会话渲染的悬浮窗，展示会话目标、这次请求和离开后的新进展。">
-  <p><strong>macOS 14+</strong>　 ·　 SwiftUI　 ·　 本地与 SSH 会话　 ·　 <a href="LICENSE">MIT</a></p>
-  <p><a href="#快速开始">快速开始</a>　 ·　 <a href="#使用方式">使用方式</a>　 ·　 <a href="PRIVACY.md">隐私说明</a>　 ·　 <a href="SECURITY.md">安全反馈</a></p>
+  <p><strong>macOS 14+</strong>　 ·　 <a href="LICENSE">MIT</a></p>
+  <p><a href="#快速开始">快速开始</a>　 ·　 <a href="#使用方式">使用方式</a>　 ·　 <a href="PRIVACY.md">隐私说明</a>　 ·　 <a href="SECURITY.md">安全反馈（英文）</a></p>
 </div>
 
 # ThreadCue
@@ -65,7 +65,7 @@ CLI 需要支持临时会话、只读模式和结构化输出，详见 [Brief.sw
 | `./Assets/render.sh` | 用[矢量图形](Sources/Brand.swift)和[悬浮窗组件](Sources/Card.swift)重新渲染 Logo 和中英文封面。 |
 | `python3 package.py` | 按清单生成源码 ZIP，包含文档和图片，不包含应用、偏好设置和 Git 历史。 |
 
-提交问题时，请按照[安全说明](SECURITY.md)使用虚构数据。
+提交问题时，请按照[安全说明（英文）](SECURITY.md)使用虚构数据。
 
 ## 许可证
 

@@ -1,7 +1,7 @@
 <div align="center">
   <p><strong>English</strong> · <a href="README_zh.md">简体中文</a></p>
   <img src="Assets/cover_en.png" width="100%" alt="ThreadCue — Pick up where you left off. A sample Codex thread shows a fix in progress and three updates since the reader last checked in.">
-  <p><strong>macOS 14+</strong> &nbsp; · &nbsp; SwiftUI &nbsp; · &nbsp; Local and SSH sessions &nbsp; · &nbsp; <a href="LICENSE">MIT</a></p>
+  <p><strong>macOS 14+</strong> &nbsp; · &nbsp; <a href="LICENSE">MIT</a></p>
   <p><a href="#quick-start">Quick start</a> &nbsp; · &nbsp; <a href="#using-threadcue">Using ThreadCue</a> &nbsp; · &nbsp; <a href="#privacy">Privacy</a> &nbsp; · &nbsp; <a href="#development">Development</a></p>
 </div>
 
@@ -55,7 +55,7 @@ Remote summaries require a second opt-in for each host. Enable summaries first, 
 
 **Online summaries are off by default.** Enabling them sends the thread title, goal, latest request, status, and excerpts from recent replies to Codex through your local CLI. This counts toward your Codex usage. The CLI may be signed in to a different account from the desktop app.
 
-ThreadCue filters common secrets, but names and project details can still appear in excerpts. It caches summaries in memory, saves preferences locally, and can show original messages in the history view. Read the [full privacy notes](PRIVACY.md) and [security policy](SECURITY.md) in Chinese before working with sensitive material.
+ThreadCue filters common secrets, but names and project details can still appear in excerpts. It caches summaries in memory, saves preferences locally, and can show original messages in the history view. Before working with sensitive material, review the [security policy](SECURITY.md) and the [privacy notes in Chinese](PRIVACY.md).
 
 ## Known limitations
 
