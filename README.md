@@ -70,6 +70,10 @@ ThreadCue filters common secrets, but names and project details can still appear
 
 Please use synthetic examples in bug reports. Keep private messages, credentials, and raw session logs out of public issues.
 
+## Contributors
+
+[@ander-liu](https://github.com/ander-liu) created and maintains ThreadCue.
+
 ## License
 
 ThreadCue is available under the [MIT License](LICENSE).
