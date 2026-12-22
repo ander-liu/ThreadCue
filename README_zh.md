@@ -66,10 +66,6 @@ CLI 需要支持临时会话、只读模式和结构化输出，详见 [Brief.sw
 
 提交问题时，请按照[安全说明（英文）](SECURITY.md)使用虚构数据。
 
-## 贡献者
-
-ThreadCue 由 [@ander-liu](https://github.com/ander-liu) 创建和维护。
-
 ## 许可证
 
 本项目采用 [MIT 许可证](LICENSE)。
