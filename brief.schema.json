@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"required":["goal","request","result","previous"],"properties":{"goal":{"type":"string"},"request":{"type":"string"},"result":{"type":"string"},"previous":{"type":"string"}}}

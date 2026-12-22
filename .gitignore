@@ -1,0 +1,12 @@
+.build/
+.threadcue-build.*/
+*.app/
+*.zip
+preview-*.png
+.DS_Store
+.threadcue-summary-consent
+*.log
+*.jsonl
+*.sqlite*
+.env*
+__pycache__/
